@@ -1,0 +1,7 @@
+{
+  "name": "CardioGuard AI - Clinical Decision Support",
+  "description": "An advanced heart failure risk stratification and monitoring system for final-year engineering project, utilizing multimodal temporal learning and LLM-driven clinical reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
